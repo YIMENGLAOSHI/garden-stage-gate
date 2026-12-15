@@ -24,6 +24,30 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `garden-stage-gate/` | 工具子目录：`hash_on_acquisition.py`（采集即锁定守护进程） |
+| `docs/` | 阶段门与数据纪律、跨仓数据契约、沟通模板、结项报告 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `patents/` | 发明专利说明书草案 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+
+## 复现命令
+
+```bash
+# 语法与台账自检（与 CI 一致）
+python3 -m compileall -q .
+
+# 守护进程：监视落盘目录，新文件 5 秒内算 sha256 追加台账（Ctrl-C 结束）
+python3 garden-stage-gate/tools/hash_on_acquisition.py --watch /tmp/watch \
+  --project G0 --research-phase Confirmatory --operator tester --ledger /tmp/ledger.csv
+```
+
+**未在本机验证**：
+- 守护进程依赖真实仪器落盘目录与长跑窗口，本机只验证了启动与参数解析（数秒后超时终止），完整批次**未验证**。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |
