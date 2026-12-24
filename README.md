@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 29 次提交 · **千界花园 G0 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-stage-gate/commits/main) · **千界花园 G0 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 全部花园硬科技研究线的公共契约层：把「不许事后改指标、不许删失败数据、不许拿退出码冒充断言」变成流程与模板。
 
@@ -52,13 +52,13 @@ python3 garden-stage-gate/tools/hash_on_acquisition.py --watch /tmp/watch \
 
 | 项目 | 关系 |
 |---|---|
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | FCF schema 消费方 |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | null 登记下游 |
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 五维验收消费方 |
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | 元审计对象 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | FCF schema 消费方 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | null 登记下游 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 五维验收消费方 |
+| [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | 元审计对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
