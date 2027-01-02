@@ -41,6 +41,7 @@ jobs:
         run: |
           python - <<'PY'
           import csv, re
+          import sys
           rows = list(csv.reader(open("ledger/ledger.csv", encoding="utf-8")))
           h = rows[0]; i = h.index("raw_sha256")
           for r in rows[1:]:
@@ -48,3 +49,5 @@ jobs:
                   sys.exit("raw_sha256 must be 64-hex: %r" % r[i])
           print("sha256 format OK")
           PY
+      - name: evidence receipt contract tests
+        run: python -m unittest discover -s tests -v
