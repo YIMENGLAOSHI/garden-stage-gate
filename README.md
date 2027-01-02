@@ -40,6 +40,9 @@
 # 语法与台账自检（与 CI 一致）
 python3 -m compileall -q .
 
+# 证据回执契约测试（仅使用合成测试值）
+python3 -m unittest discover -s tests -v
+
 # 守护进程：监视落盘目录，新文件 5 秒内算 sha256 追加台账（Ctrl-C 结束）
 python3 garden-stage-gate/tools/hash_on_acquisition.py --watch /tmp/watch \
   --project G0 --research-phase Confirmatory --operator tester --ledger /tmp/ledger.csv
